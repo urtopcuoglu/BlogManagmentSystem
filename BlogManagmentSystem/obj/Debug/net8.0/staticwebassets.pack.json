@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Asus Gaming\\RiderProjects\\BlogManagmentSystem\\BlogManagmentSystem\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\BlogManagmentSystem.bundle.scp.css",
+      "PackagePath": "staticwebassets\\BlogManagmentSystem.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Asus Gaming\\RiderProjects\\BlogManagmentSystem\\BlogManagmentSystem\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\Users\\Asus Gaming\\RiderProjects\\BlogManagmentSystem\\BlogManagmentSystem\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Asus Gaming\\RiderProjects\\BlogManagmentSystem\\BlogManagmentSystem\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Asus Gaming\\RiderProjects\\BlogManagmentSystem\\BlogManagmentSystem\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.BlogManagmentSystem.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.BlogManagmentSystem.props",
+      "PackagePath": "build\\BlogManagmentSystem.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.BlogManagmentSystem.props",
+      "PackagePath": "buildMultiTargeting\\BlogManagmentSystem.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.BlogManagmentSystem.props",
+      "PackagePath": "buildTransitive\\BlogManagmentSystem.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
