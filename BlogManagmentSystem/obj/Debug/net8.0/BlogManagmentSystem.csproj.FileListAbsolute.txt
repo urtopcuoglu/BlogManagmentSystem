@@ -139,3 +139,4 @@ C:\Users\Asus Gaming\RiderProjects\BlogManagmentSystem\BlogManagmentSystem\obj\D
 C:\Users\Asus Gaming\RiderProjects\BlogManagmentSystem\BlogManagmentSystem\obj\Debug\net8.0\BlogManagmentSystem.pdb
 C:\Users\Asus Gaming\RiderProjects\BlogManagmentSystem\BlogManagmentSystem\obj\Debug\net8.0\BlogManagmentSystem.genruntimeconfig.cache
 C:\Users\Asus Gaming\RiderProjects\BlogManagmentSystem\BlogManagmentSystem\obj\Debug\net8.0\ref\BlogManagmentSystem.dll
+C:\Users\Asus Gaming\RiderProjects\BlogManagmentSystem\BlogManagmentSystem\obj\Debug\net8.0\BlogManagmentSystem.sourcelink.json

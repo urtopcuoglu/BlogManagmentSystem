@@ -31,5 +31,22 @@ public class ApplicationUser : IdentityUser
     /// Son güncelleme tarihi
     /// </summary>
     public DateTime? UpdatedAt { get; set; }
+    
+    // Navigation Properties
+    
+    /// <summary>
+    /// Kullanıcının yazar profili (eğer yazarsa)
+    /// </summary>
+    public virtual Author? AuthorProfile { get; set; }
+    
+    /// <summary>
+    /// Kullanıcının oluşturduğu blog yazıları
+    /// </summary>
+    public virtual ICollection<Post> CreatedPosts { get; set; } = new List<Post>();
+    
+    /// <summary>
+    /// Kullanıcının güncellediği blog yazıları
+    /// </summary>
+    public virtual ICollection<Post> UpdatedPosts { get; set; } = new List<Post>();
 }
 
